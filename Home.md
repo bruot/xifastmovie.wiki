@@ -24,9 +24,9 @@ You should also install xiAPI, which can be done by installing the Ximea softwar
 
 Using xiFastMovie is pretty straightforward. Make sure a Ximea camera is connected. On Windows, execute cmd.exe and type
 
-    xifastmovie.exe -n 100 -r 20 -e 5000
+    xifastmovie.exe -n 100 -r 20 -e 5000 -w 400 -h 300
 
-to record 100 frames at 20 frames per second and with an exposure time of 5000 microseconds.
+to record 100 frames of 400x300 pixels at 20 frames per second, with an exposure time of 5000 microseconds.
 
 For a complete description of the command parameters, type
 
