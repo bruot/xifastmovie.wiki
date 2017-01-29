@@ -6,6 +6,8 @@
 
 Movies are stored in a custom uncompressed format (.raw/.rawm) that is fast to save to the disk compared to other formats. Movies can be loaded in Python or Matlab for analysis with the provided scripts. The [CorrTrack](https://github.com/bruot/corrtrack/wiki) software can also be used as a movie player for .raw/.rawm movies.
 
+![xiFastMovie windows](https://www.bruot.org/hp/xifastmovie/pics/xifastmovie_windows_312px.png)
+
 ## How does xiFastMovie work?
 
 When launching xiFastMovie in a prompt with appropriate parameters, it starts recording a movie to the RAM.  The program uses the [Ximea API](https://www.ximea.com/support/wiki/apis/xiAPI) to communicate with the camera.  Once finished xiFastMovie saves two files: a stream that contains the frames data (.raw file), and an XML file that contains information on the camera, recording settings and the frame timestamps (.rawm file).
