@@ -33,3 +33,9 @@ For a complete description of the command parameters, type
     xifastmovie.exe --help
 
 See the "utils" folder for scripts to load the movie files in Python and Matlab. You may also consider using [CorrTrack](https://github.com/bruot/corrtrack/wiki) to play the movies or extract them as TIFF images.
+
+## Licence
+
+xiFastMovie is released under the terms of the [GNU General Public Licence v3](https://www.gnu.org/licenses/gpl-3.0.txt).
+
+Feedback on and contributions to this project are welcome!
