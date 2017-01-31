@@ -1,7 +1,5 @@
 # xiFastMovie Project Home
 
-**[Binaries and code coming soon...]**
-
 **xiFastMovie is a command-line tool to record movies from Ximea cameras.** It is efficient at taking movies at high framerate and of large size.
 
 Movies are stored in a custom uncompressed format (.raw/.rawm) that is fast to save to the disk compared to other formats. Movies can be loaded in Python or Matlab for analysis with the provided scripts. The [CorrTrack](https://github.com/bruot/corrtrack/wiki) software can also be used as a movie player for .raw/.rawm movies.
@@ -18,7 +16,7 @@ xiFastMovie works on Windows 7 and 10, and is expected to work on other systems 
 
 Binaries are only provided for Windows. For other systems, you should compile the [sources](https://github.com/bruot/xifastmovie).
 
-**Latest release for Windows: [Download zip](https://www.bruot.org/hp/xifastmovie/releases/1.4/xifastmovie_1_4_win_x64.zip)**
+**Latest release: [xiFastMovie 1.4 for Windows x64 download](https://www.bruot.org/hp/xifastmovie/releases/1.4/xifastmovie_1_4_win_x64.zip) (7.5 MB)**
 
 You should also install xiAPI, which can be done by installing the Ximea software package from [here](https://www.ximea.com/support/wiki/apis/xiAPI). Once installed, either add C:\XIMEA\API\x64 to your PATH environment variable, or simply copy the xiapi64.dll file from this folder to the folder containing xifastmovie.exe.
 
